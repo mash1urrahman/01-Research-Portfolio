@@ -1,7 +1,6 @@
 # Patient-Derived Organoids and Organ-on-a-Chip Technologies in Precision Oncology: From Patient-Specific Disease Modelling to Functional Drug Response Prediction
 
 **Author:** Mashiur Rahman  
-**Context:** Independent Literature Synthesis — Prepared in alignment with Erasmus Mundus Joint Master’s Research Tracks (*Precision Oncology, 3D Disease Modelling, Microphysiological Systems & Translational Pharmacology*)  
 **Scope:** PRISMA 2020-guided thematic synthesis of 10 high-impact systematic reviews, meta-analyses, and bibliometric syntheses (2026) evaluating patient-derived organoids (PDOs), tumour-on-a-chip microphysiological systems (MPS), and computational PBPK/QSP/digital-twin integration.
 
 ![Patient-Derived Organoids & Organ-on-a-Chip in Precision Oncology](Patient-Derived%20Organoids%20%26%20Organ-on-a-Chip%20in%20Precision%20Oncology.jpg)
