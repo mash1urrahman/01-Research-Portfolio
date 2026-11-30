@@ -1,5 +1,10 @@
 # Research Portfolio
 
+**Author:** Mashiur Rahman  
+**Academic Background:** B.S. in Biochemistry and Biotechnology, North South University (NSU)
+
+![Mashiur Rahman - Academic Research Portfolio](Mashiur%20Rahman%20-%20Academic%20Research%20Protfolio.jpg)
+
 Welcome to my academic research repository. This portfolio highlights my ongoing and completed research projects, clinical molecular data investigations, and structured literature reviews across **Cancer Biology**, **Molecular Oncology**, **Epigenetics**, **Structural Bioinformatics**, **3D Organoid/MPS Models**, **Neurobiology**, and **AI-Driven Multimodal Phenotyping**.
 
 ---
